@@ -1,3 +1,9 @@
+> **No longer maintained.** BlueRival no longer works on this project. It stays here for reference: it gets no fixes, no security updates and no new releases. BlueRival's maintained open-source projects are at https://bluerival.com/oss.
+>
+> The npm package `outlook` is deprecated.
+>
+> This repository is BlueRival's fork of [jasonjoh/node-outlook](https://github.com/jasonjoh/node-outlook). Look there for the project itself.
+
 # Node.js Wrapper for Office 365 APIs Client Library #
 
 This library provides a light-weight implementation of the Outlook [Mail](https://msdn.microsoft.com/office/office365/APi/mail-rest-operations), [Calendar](https://msdn.microsoft.com/office/office365/APi/calendar-rest-operations), and [Contacts](https://msdn.microsoft.com/office/office365/APi/contacts-rest-operations) APIs. 
